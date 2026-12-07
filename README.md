@@ -1,6 +1,6 @@
 # Claude Code & Agent Skills 🧠⚡
 
-[![Skills Count](https://img.shields.io/badge/Skills-22%20Available-blue.svg)](skills.json)
+[![Skills Count](https://img.shields.io/badge/Skills-23%20Available-blue.svg)](skills.json)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 [![Compatible](https://img.shields.io/badge/Compatible-Claude%20Code%20%7C%20Antigravity%20%7C%20Cursor%20%7C%20OpenHands-orange.svg)](#)
 [![Validation](https://github.com/kanchan-nath/claude-code-skills/actions/workflows/validate-skills.yml/badge.svg)](https://github.com/kanchan-nath/claude-code-skills/actions)
@@ -65,6 +65,7 @@ curl -fsSL https://raw.githubusercontent.com/kanchan-nath/claude-code-skills/mai
 | [`content-ideas`](skills/content-ideas/SKILL.md) | Content & Media | `/content-ideas`, `"pull content ideas"`, transcript `.txt` / text | Turns video transcripts (pasted text or uploaded `.txt` files) into trackable content-idea rows in Notion. |
 | [`create-linkedin-post`](skills/create-linkedin-post/SKILL.md) | Social Publishing | `"create a LinkedIn post"`, `"write a post for LinkedIn"` | End-to-end LinkedIn post workflow: humanized draft, AI vs human review, image/carousel generation, and scheduling. |
 | [`dsa`](skills/dsa/SKILL.md) | Software Development | `/dsa`, LeetCode links, `"help me solve this dsa"` | DSA & LeetCode micro-step coach that guides you through problem-solving step by step without spoiling the solution. |
+| [`git-sync-loop`](skills/git-sync-loop/SKILL.md) | Repo & Skill Ops | `/git-sync-loop`, `"one change one commit one push"` | Graph-indexed multi-repo Git syncer for Coding folders; commits and pushes every dirty file individually in a 1-change = 1-commit = 1-push loop. |
 | [`hackathon-winner`](skills/hackathon-winner/SKILL.md) | Career & Jobs | `/hackathon-winner`, `"win this hackathon"` | 5-member autonomous hackathon team (Strategist, Architect, Builder, Judge Auditor, Video Educator) for Gemini Desktop. |
 | [`hashnode`](skills/hashnode/SKILL.md) | Technical Writing | `/hashnode`, `"write a blog on X"`, `"turn this code into a blog"` | Long-form technical blog posts for Hashnode optimized for search rankings, retention, and readability. |
 | [`job`](skills/job/SKILL.md) | Career & Jobs | `/job`, `"write outreach for this job"`, application questions | Recruiter outreach messages and tailored job application answers in down-to-earth, natural English. |

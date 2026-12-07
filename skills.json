@@ -2,7 +2,7 @@
   "repository": "https://github.com/kanchan-nath/claude-code-skills",
   "description": "Production AI Agent Skills for Claude Code, Antigravity, OpenHands, and Agentic Workflows.",
   "version": "1.0.0",
-  "total_skills": 22,
+  "total_skills": 23,
   "skills": [
     {
       "name": "apply-qa",
@@ -65,6 +65,18 @@
       "directory": "skills/dsa",
       "files": [
         "skills/dsa/SKILL.md"
+      ]
+    },
+    {
+      "name": "git-sync-loop",
+      "category": "General",
+      "triggers": "`/Users`, `/git-sync-loop`, `commit and push all coding folders`",
+      "description": "Graph-indexed multi-repo Git syncer for /Users/kanchannath/Coding. Maintains a persistent repo graph (repo_graph.json) to skip full directory scans and save tokens, finds all uncommitted file changes, and commits + pushes each change individually in a 1-change = 1-commit = 1-push loop to GitHub. Trigger on /git-sync-loop, 'commit and push all coding folders', 'one change one commit one push', or 'sync coding repos'.",
+      "path": "skills/git-sync-loop/SKILL.md",
+      "directory": "skills/git-sync-loop",
+      "files": [
+        "skills/git-sync-loop/SKILL.md",
+        "skills/git-sync-loop/scripts/repo_graph.py"
       ]
     },
     {

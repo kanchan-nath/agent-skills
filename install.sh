@@ -13,6 +13,7 @@ AVAILABLE_SKILLS=(
   "content-ideas"
   "create-linkedin-post"
   "dsa"
+  "git-sync-loop"
   "hackathon-winner"
   "hashnode"
   "job"
