@@ -1,0 +1,41 @@
+{
+  "duration": 30.0,
+  "sections": [
+    { "kind": "tense", "start": 0.0, "end": 6.2, "root": 38 },
+    { "kind": "frantic", "start": 6.3, "end": 14.55 },
+    { "kind": "tense", "start": 15.0, "end": 17.3, "root": 37 },
+    { "kind": "happy", "start": 19.4, "end": 21.0, "root": 64 },
+    { "kind": "tense", "start": 21.0, "end": 23.55, "root": 36 },
+    { "kind": "happy", "start": 28.2, "end": 30.0, "root": 62 }
+  ],
+  "ducks": [],
+  "cues": [
+    { "t": 0.0, "name": "engine", "gain": 0.9, "pan": -0.3 },
+    { "t": 0.25, "name": "heartbeat", "gain": 0.7 },
+    { "t": 2.42, "name": "dun", "gain": 0.8 },
+    { "t": 3.72, "name": "slide_down", "gain": 0.6 },
+    { "t": 5.85, "name": "car_door", "gain": 1.0, "pan": -0.2 },
+    { "t": 5.0, "name": "boing", "gain": 0.35 },
+    { "t": 6.15, "name": "tape", "gain": 0.8 },
+    { "t": 7.2, "name": "whoosh", "gain": 0.45, "pan": 0.4 },
+    { "t": 8.4, "name": "whoosh", "gain": 0.45, "pan": -0.4 },
+    { "t": 9.7, "name": "whoosh", "gain": 0.5, "pan": 0.3 },
+    { "t": 11.0, "name": "whoosh", "gain": 0.45, "pan": -0.3 },
+    { "t": 12.3, "name": "whoosh", "gain": 0.45, "pan": 0.4 },
+    { "t": 14.55, "name": "slap", "gain": 0.9 },
+    { "t": 14.62, "name": "ding", "gain": 0.6 },
+    { "t": 15.1, "name": "steps", "gain": 0.6, "pan": 0.4 },
+    { "t": 15.55, "name": "creak", "gain": 0.8, "pan": 0.4 },
+    { "t": 16.45, "name": "creak", "gain": 0.6, "pan": 0.4 },
+    { "t": 17.45, "name": "switch", "gain": 0.9, "pan": 0.4 },
+    { "t": 19.45, "name": "twinkle", "gain": 0.4 },
+    { "t": 21.1, "name": "steps", "gain": 0.6, "pan": 0.2 },
+    { "t": 23.5, "name": "creak", "gain": 0.5, "pan": 0.3 },
+    { "t": 23.62, "name": "crash", "gain": 1.0 },
+    { "t": 26.55, "name": "boing", "gain": 0.5 },
+    { "t": 26.92, "name": "dundundun", "gain": 0.85 },
+    { "t": 28.25, "name": "whoosh", "gain": 0.4 },
+    { "t": 29.15, "name": "pop", "gain": 1.0 },
+    { "t": 29.2, "name": "twinkle", "gain": 0.4 }
+  ]
+}

@@ -1,0 +1,11 @@
+# Archive records (all real, all free to use)
+
+| file | record | date | author | licence | source |
+|---|---|---|---|---|---|
+| `panic_crowd_1907.png` | 1907 Panic.png | 1907-10 | Unknown authorUnknown author | Public domain | https://commons.wikimedia.org/wiki/File%3A1907_Panic.png |
+| `knickerbocker.jpg` | Knickerbocker Trust Co., exterior view, New York LCCN2014680464.jpg |  | Bain News Service, publisher | Public domain | https://commons.wikimedia.org/wiki/File%3AKnickerbocker_Trust_Co.%2C_exterior_view%2C_New_York_LCCN2014680464.jpg |
+| `morgan_steichen.jpg` | Edward Steichen - Photographic portrait of Pierpont Morgan (1837-1913).jpg | 1903 | Edward Steichen | Public domain | https://commons.wikimedia.org/wiki/File%3AEdward_Steichen_-_Photographic_portrait_of_Pierpont_Morgan_%281837-1913%29.jpg |
+| `morgan_seated.jpg` | John Pierpont Morgan, half-length portrait, seated, facing slightly right LCCN93516912.jpg | 1903 | Steichen, Edward, 1879-1973, photographer | Public domain | https://commons.wikimedia.org/wiki/File%3AJohn_Pierpont_Morgan%2C_half-length_portrait%2C_seated%2C_facing_slightly_right_LCCN93516912.jpg |
+| `fed_act_1913.jpg` | Act of December 23, 1913 (Federal Reserve Banks Act), Public Law 63-43, 38 STAT 251, which established Federal reserve banks to furnish an elastic currency, to afford means of redis - DPLA - 04f67d165e9516e0e7f5e001c59d453a (page 1).jpg | 23 December 1913 | National Archives and Records Administration. Office of the Federal Register. 4/1/1985 | Public domain | https://commons.wikimedia.org/wiki/File%3AAct_of_December_23%2C_1913_%28Federal_Reserve_Banks_Act%29%2C_Public_Law_63-43%2C_38_STAT_251%2C_which_established_Federal_reserve_banks_to_furnish_an_elastic_currency%2C_to_afford_means_of_redis_-_DPLA_-_04f67d165e9516e0e7f5e001c59d453a_%28page_1%29.jpg |
+| `nyse.jpg` | New York Stock Exchange LCCN2005697001.jpg | 1904 | Miscellaneous Items in High Demand, PPOC, Library of Congress | Public domain | https://commons.wikimedia.org/wiki/File%3ANew_York_Stock_Exchange_LCCN2005697001.jpg |
+| `baker.jpg` | Three portraits of George F. Baker.jpg | by 1924date QS:P,+1924-00-00T00:00:00Z/7,P1326,+1924-00-00T00:00:00Z/9 | Unknown photographer | Public domain | https://commons.wikimedia.org/wiki/File%3AThree_portraits_of_George_F._Baker.jpg |

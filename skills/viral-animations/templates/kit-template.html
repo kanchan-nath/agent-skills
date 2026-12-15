@@ -1,0 +1,100 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{TITLE}}: animation kit</title>
+<style>
+  :root{--bg:#0f0f10;--card:#18181b;--text:#f4f4ee;--muted:#a1a1aa;--line:#2a2a2e;--accent:#f5c451;--tag:#2a2416}
+  @media (prefers-color-scheme: light){:root{--bg:#fafaf7;--card:#ffffff;--text:#18181b;--muted:#52525b;--line:#e4e4e7;--accent:#b7791f;--tag:#fdf3dc}}
+  *{box-sizing:border-box}
+  body{background:var(--bg);color:var(--text);font:16px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;margin:0;padding:24px 16px}
+  main{max-width:880px;margin:0 auto}
+  h1{font-size:30px;margin:0 0 6px} h2{font-size:21px;margin:36px 0 10px;padding-top:16px;border-top:1px solid var(--line)}
+  .badge{display:inline-block;background:var(--tag);color:var(--accent);border:1px solid var(--accent);border-radius:999px;padding:2px 10px;font-size:13px;font-weight:600;margin-bottom:10px}
+  p.sub{color:var(--muted);margin:0 0 20px}
+  .scroll{overflow-x:auto}
+  table{width:100%;border-collapse:collapse;margin:10px 0;font-size:14.5px} th,td{border:1px solid var(--line);padding:8px 10px;text-align:left;vertical-align:top} th{background:var(--card)}
+  .box{position:relative;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:16px 16px 14px;margin:10px 0 6px}
+  .box pre{white-space:pre-wrap;word-wrap:break-word;margin:0;padding-right:64px;font:13.5px/1.55 ui-monospace,Menlo,Consolas,monospace}
+  .copy{position:absolute;top:8px;right:8px;background:var(--accent);color:#111;border:0;border-radius:6px;padding:5px 10px;font-weight:600;cursor:pointer}
+  .how{color:var(--muted);font-size:14.5px}
+  .attach{background:var(--card);border-left:3px solid var(--accent);padding:8px 12px;margin:8px 0;font-size:14.5px}
+  ol li,ul li{margin:4px 0}
+</style></head>
+<body><main>
+<!-- Fill every {{PLACEHOLDER}}. Repeat a picture section for each new picture. Delete these comments. -->
+<span class="badge">{{STYLE: Animated Movie / Retro Game}} · {{LENGTH}} seconds</span>
+<h1>{{TITLE}}</h1>
+<p class="sub">{{ONE_LINE_DESCRIPTION}}</p>
+
+<h2>The story</h2>
+<p><b>Logline:</b> {{LOGLINE}}</p>
+<div class="scroll"><table>
+<tr><th>Time</th><th>Beat</th><th>What happens</th><th>Spoken line</th></tr>
+<!-- one row per beat -->
+<tr><td>{{0–4s}}</td><td>{{Beat}}</td><td>{{WHAT_HAPPENS}}</td><td>{{LINE_OR_none}}</td></tr>
+</table></div>
+<p>{{WHY_IT_HITS}}</p>
+
+<h2>Your references ({{N}})</h2>
+<div class="scroll"><table>
+<tr><th>Order</th><th>Picture</th><th>Status</th><th>Name it</th><th>Tag</th></tr>
+<tr><td>1</td><td>{{PICTURE}}</td><td>{{New: Step X / Already made}}</td><td>{{Name}}</td><td>@{{Name}}</td></tr>
+</table></div>
+<p class="how">Pick High quality and 2K for every picture. Make the pictures top to bottom, and check each one before the next.</p>
+<!-- Retro Game only: -->
+<p class="how">{{RETRO_ONLY: The style reference pictures (retro-style-man.jpg, retro-style-place.jpg...) are in this folder, next to this document. Drag them in where a step says "attach".}}</p>
+
+<!-- PICTURE SECTION: repeat for each new picture -->
+<h2>Step {{X}}: {{PICTURE_NAME}}</h2>
+<p class="how">Image → GPT Image 2.5 <b>{{Flare/Sunburst}}</b> → <b>{{16:9/3:4}}</b></p>
+<div class="attach"><b>Attach:</b> {{WHAT_TO_ATTACH, in order, with exact file names / "nothing"}}</div>
+<div class="box"><button class="copy">Copy</button><pre>{{PROMPT}}</pre></div>
+
+<h2>The video: one prompt, one {{LENGTH}}-second clip</h2>
+<ol>
+<li><b>Video → Create video → Seedance 2.5</b></li>
+<li><b>Add references</b> in this order: {{ORDERED_LIST}}</li>
+<li><b>Paste the whole prompt</b> below.</li>
+<li><b>Set the tags:</b> in CAST AND PLACES, delete each @tag, type <b>@</b> and pick the matching picture. If Higgsfield shows "Image1" instead of the name, that's fine.</li>
+<li><b>Settings:</b> Duration <b>{{LENGTH}}s</b> · 16:9 · Audio <b>On</b> · <b>480p</b> for the test ({{TEST_COST}} credits).</li>
+<li><b>Generate</b>, then watch it in full with sound and go through the checklist below.</li>
+<li><b>When the test is right:</b> make the final at <b>1080p</b> ({{COST_1080}}) or <b>4K</b> ({{COST_4K}}) for the sharpest result. If Higgsfield offers to finish your 480p test in higher quality, use that: it keeps the same take.</li>
+</ol>
+<div class="box"><button class="copy">Copy</button><pre>{{VIDEO_PROMPT}}</pre></div>
+<!-- optional: delete this line if the story has no switch line --><p class="how">{{ONE_LINE_SWITCH_FOR_A_SECOND_VERSION}}</p>
+
+<h2>Check the result</h2>
+<ul>
+<li>{{CHECK_1}}</li><li>{{CHECK_2}}</li><li>{{CHECK_3}}</li><li>{{CHECK_4}}</li>
+</ul>
+
+<h2>If something breaks</h2>
+<ul>
+<li>One shot wrong: change only that shot's line in the prompt and generate the 480p test again.</li>
+<li>{{STORY_SPECIFIC_FIX, e.g. "If Nonno gets Marco's face, add: he has a thick white mustache and looks nothing like Marco."}}</li>
+<li>If the 30-second clip falls apart: split it at {{ACT_BREAK, e.g. 16s}} into two 15-second clips, and start the second exactly where the first ended.</li>
+</ul>
+
+<h2>Finish it</h2>
+<ul>
+<li><b>Music:</b> {{MUSIC_PLAN: one short cue per beat, where it cuts to silence}}</li>
+<li><b>Subtitles:</b> {{SUBTITLE_PLAN: "white bold with a black outline, like an old game" / "small film subtitles" / "none"}}</li>
+<li class="how">Send Claude the finished take and say "finish it": it adds the music, the subtitles and the right sound level for you.</li>
+</ul>
+
+<h2>Credits</h2>
+<div class="scroll"><table>
+<tr><th>What</th><th>Credits</th></tr>
+<tr><td>{{N_NEW}} new pictures (GPT Image 2.5, High, 2K)</td><td>about {{IMAGES_COST}}</td></tr>
+<tr><td>Seedance 2.5, {{LENGTH}}s, 480p test</td><td>{{TEST_COST}}</td></tr>
+<tr><td><b>Test total</b></td><td><b>about {{TEST_TOTAL}}</b></td></tr>
+<tr><td>Final: 1080p or 4K (only once the test is right)</td><td>{{COST_1080}} or {{COST_4K}}</td></tr>
+</table></div>
+<p class="how">Prices change. Check the cost on the Generate button.</p>
+</main>
+<script>
+document.querySelectorAll('.copy').forEach(b=>b.addEventListener('click',()=>{
+  const t=b.nextElementSibling.innerText;
+  (navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).then(()=>{b.textContent='Copied';setTimeout(()=>b.textContent='Copy',1200)}).catch(()=>{const r=document.createRange();r.selectNodeContents(b.nextElementSibling);const s=getSelection();s.removeAllRanges();s.addRange(r);});
+}));
+</script>
+</body></html>

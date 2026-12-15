@@ -1,0 +1,5 @@
+#!/bin/sh
+# Runs Python from the skill's private env (~/.engaging-carousel/venv, made by setup.sh).
+V="${EC_HOME:-$HOME/.engaging-carousel}/venv"
+if [ -x "$V/bin/python" ]; then exec "$V/bin/python" -I "$@"; fi
+echo "The engaging-carousel Python env is missing: run  bash $(cd "$(dirname "$0")" && pwd)/setup.sh" >&2; exit 1

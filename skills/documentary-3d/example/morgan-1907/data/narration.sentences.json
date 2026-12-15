@@ -1,0 +1,103 @@
+{
+ "duration": 54.565,
+ "sentences": [
+  {
+   "i": 0,
+   "v": "n",
+   "text": "In October nineteen oh seven, the money in New York began to disappear.",
+   "start": 0.3,
+   "end": 4.991
+  },
+  {
+   "i": 1,
+   "v": "n",
+   "text": "And only one man could stop it.",
+   "start": 5.291,
+   "end": 7.17
+  },
+  {
+   "i": 2,
+   "v": "n",
+   "text": "J. Pierpont Morgan.",
+   "start": 7.42,
+   "end": 8.899
+  },
+  {
+   "i": 3,
+   "v": "n",
+   "text": "America had no central bank. Nobody whose job it was to end a panic.",
+   "start": 9.599,
+   "end": 14.577
+  },
+  {
+   "i": 4,
+   "v": "n",
+   "text": "When the Knickerbocker Trust ran out of cash, the lines spread from bank to bank.",
+   "start": 15.077,
+   "end": 19.84
+  },
+  {
+   "i": 5,
+   "v": "n",
+   "text": "The stock exchange was minutes from closing its doors.",
+   "start": 20.24,
+   "end": 23.632
+  },
+  {
+   "i": 6,
+   "v": "n",
+   "text": "Morgan raised over twenty million dollars in a quarter of an hour.",
+   "start": 23.982,
+   "end": 27.931
+  },
+  {
+   "i": 7,
+   "v": "n",
+   "text": "Then, on a Saturday night, he called the city's bankers to his library.",
+   "start": 28.531,
+   "end": 32.796
+  },
+  {
+   "i": 8,
+   "v": "n",
+   "text": "And locked the door.",
+   "start": 33.146,
+   "end": 34.349
+  },
+  {
+   "i": 9,
+   "v": "n",
+   "text": "At four forty-five in the morning, they agreed to a twenty-five million dollar rescue.",
+   "start": 35.149,
+   "end": 40.373
+  },
+  {
+   "i": 10,
+   "v": "n",
+   "text": "The panic broke.",
+   "start": 40.873,
+   "end": 42.007
+  },
+  {
+   "i": 11,
+   "v": "n",
+   "text": "A seventy-year-old man had done the job of a central bank.",
+   "start": 42.706,
+   "end": 46.611
+  },
+  {
+   "i": 12,
+   "v": "n",
+   "text": "Six years later, Congress made sure no one would ever have to again.",
+   "start": 47.061,
+   "end": 51.255
+  },
+  {
+   "i": 13,
+   "v": "n",
+   "text": "The Federal Reserve.",
+   "start": 51.655,
+   "end": 52.965
+  }
+ ]
+}

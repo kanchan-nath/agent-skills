@@ -1,0 +1,7 @@
+#!/bin/sh
+# Runs Python from the skill's private env (~/.seamless-carousel/venv, made by setup.sh).
+#   scripts/py scripts/<tool>.py ...
+V="${SEAMLESS_HOME:-$HOME/.seamless-carousel}/venv"
+if [ -x "$V/bin/python" ]; then exec "$V/bin/python" -I -B "$@"; fi
+echo "The seamless-carousel Python env is missing. Run once:  bash \"$(cd "$(dirname "$0")" && pwd)/setup.sh\"" >&2
+exit 1

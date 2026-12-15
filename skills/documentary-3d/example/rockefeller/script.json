@@ -1,0 +1,20 @@
+{
+ "title": "Rockefeller — a 3D documentary",
+ "narrator": { "voice": "am_michael", "speed": 0.98 },
+ "lines": [
+  { "text": "In the age of oil, one name made every rival go quiet.", "gap": 0.25 },
+  { "text": "John D. Rockefeller.", "gap": 0.7 },
+  { "text": "The papers called him America's first billionaire.", "gap": 0.55 },
+  { "text": "His company, Standard Oil, swallowed its competitors one by one,", "gap": 0.15 },
+  { "text": "until, by eighteen eighty, it refined nine of every ten barrels in America.", "gap": 0.6 },
+  { "text": "Cartoonists drew it as an octopus, its arms wrapped around the Capitol.", "gap": 0.5 },
+  { "text": "A reporter named Ida Tarbell spent years exposing how he did it.", "gap": 0.45 },
+  { "text": "And a president set out to break him.", "gap": 0.65 },
+  { "text": "In nineteen eleven, the Supreme Court split his empire into thirty-four companies.", "gap": 0.45 },
+  { "text": "It only made him richer.", "gap": 0.95 },
+  { "text": "But the titan of oil started with almost nothing.", "gap": 0.55 },
+  { "text": "Richford, New York. Eighteen thirty-nine.", "gap": 0.55 },
+  { "text": "A small farmhouse, a lamp in the window,", "gap": 0.2 },
+  { "text": "and a boy who would one day sell the whole world its light.", "gap": 1.6 }
+ ]
+}

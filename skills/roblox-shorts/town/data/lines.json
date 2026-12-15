@@ -1,0 +1,402 @@
+{
+ "duration": 98.478,
+ "lines": [
+  {
+   "i": 0,
+   "v": "N",
+   "text": "I told my dad one tiny lie, and ended up so small a seagull flew me across town.",
+   "start": 0.25,
+   "end": 4.899
+  },
+  {
+   "i": 1,
+   "v": "N",
+   "text": "Then it dropped me in a pie, right under the judge's spoon.",
+   "start": 5.098,
+   "end": 7.768
+  },
+  {
+   "i": 2,
+   "v": "N",
+   "text": "See, in my town, every lie makes you shrink.",
+   "start": 8.118,
+   "end": 10.273
+  },
+  {
+   "i": 3,
+   "v": "N",
+   "text": "The bigger the lie, the smaller you get.",
+   "start": 10.423,
+   "end": 11.993
+  },
+  {
+   "i": 4,
+   "v": "N",
+   "text": "That's why the mayor is the size of a jellybean.",
+   "start": 12.193,
+   "end": 14.312
+  },
+  {
+   "i": 5,
+   "v": "N",
+   "text": "Car salesmen have to drive toy cars.",
+   "start": 14.461,
+   "end": 16.384
+  },
+  {
+   "i": 6,
+   "v": "N",
+   "text": "And my big brother once said he finished his homework.",
+   "start": 16.534,
+   "end": 19.017
+  },
+  {
+   "i": 7,
+   "v": "N",
+   "text": "Nobody's seen him since.",
+   "start": 19.167,
+   "end": 20.335
+  },
+  {
+   "i": 8,
+   "v": "N",
+   "text": "But yesterday was the Giant Pumpkin Fair.",
+   "start": 20.685,
+   "end": 22.748
+  },
+  {
+   "i": 9,
+   "v": "N",
+   "text": "Dad grew a pumpkin the size of a car.",
+   "start": 22.898,
+   "end": 24.649
+  },
+  {
+   "i": 10,
+   "v": "N",
+   "text": "He told me one thing. Don't. Touch. It.",
+   "start": 24.799,
+   "end": 26.536
+  },
+  {
+   "i": 11,
+   "v": "N",
+   "text": "So I played baseball right next to it.",
+   "start": 26.736,
+   "end": 28.407,
+   "sfx": "smash",
+   "sfx_at": 28.437
+  },
+  {
+   "i": 12,
+   "v": "D",
+   "text": "Did you break my pumpkin?",
+   "start": 29.507,
+   "end": 30.827
+  },
+  {
+   "i": 13,
+   "v": "M",
+   "text": "No!",
+   "start": 30.927,
+   "end": 31.454,
+   "sfx": "zip",
+   "sfx_at": 31.484
+  },
+  {
+   "i": 14,
+   "v": "N",
+   "text": "I shrank a foot.",
+   "start": 32.004,
+   "end": 32.864
+  },
+  {
+   "i": 15,
+   "v": "D",
+   "text": "Then who did?",
+   "start": 33.014,
+   "end": 33.853
+  },
+  {
+   "i": 16,
+   "v": "M",
+   "text": "A meteor.",
+   "start": 33.953,
+   "end": 34.622,
+   "sfx": "zip",
+   "sfx_at": 34.652
+  },
+  {
+   "i": 17,
+   "v": "D",
+   "text": "Meteors aren't orange.",
+   "start": 35.172,
+   "end": 36.38
+  },
+  {
+   "i": 18,
+   "v": "M",
+   "text": "This one was.",
+   "start": 36.48,
+   "end": 37.311,
+   "sfx": "zip",
+   "sfx_at": 37.341
+  },
+  {
+   "i": 19,
+   "v": "N",
+   "text": "Now I was the size of a cat.",
+   "start": 37.861,
+   "end": 39.074
+  },
+  {
+   "i": 20,
+   "v": "N",
+   "text": "Then he saw the pumpkin seeds in my hair.",
+   "start": 39.224,
+   "end": 41.086
+  },
+  {
+   "i": 21,
+   "v": "M",
+   "text": "That's popcorn!",
+   "start": 41.186,
+   "end": 42.161,
+   "sfx": "zip",
+   "sfx_at": 42.191
+  },
+  {
+   "i": 22,
+   "v": "N",
+   "text": "Now I was the size of a mouse.",
+   "start": 42.711,
+   "end": 44.047
+  },
+  {
+   "i": 23,
+   "v": "N",
+   "text": "I had to fix this.",
+   "start": 44.247,
+   "end": 45.307
+  },
+  {
+   "i": 24,
+   "v": "N",
+   "text": "So I ran to the farm to get a new pumpkin.",
+   "start": 45.407,
+   "end": 47.446
+  },
+  {
+   "i": 25,
+   "v": "N",
+   "text": "But a seagull swooped down.",
+   "start": 47.546,
+   "end": 48.78,
+   "sfx": "whoosh",
+   "sfx_at": 48.81
+  },
+  {
+   "i": 26,
+   "v": "N",
+   "text": "It grabbed my shirt and flew me over the school, over the park, over the whole town.",
+   "start": 49.38,
+   "end": 53.199
+  },
+  {
+   "i": 27,
+   "v": "N",
+   "text": "Then it spotted the fair.",
+   "start": 53.399,
+   "end": 54.436
+  },
+  {
+   "i": 28,
+   "v": "N",
+   "text": "A hundred pumpkin pies!",
+   "start": 54.536,
+   "end": 55.729
+  },
+  {
+   "i": 29,
+   "v": "N",
+   "text": "It let go.",
+   "start": 55.879,
+   "end": 56.597,
+   "sfx": "splat",
+   "sfx_at": 56.627
+  },
+  {
+   "i": 30,
+   "v": "N",
+   "text": "I landed in a pie, right in front of the judge.",
+   "start": 57.247,
+   "end": 59.443
+  },
+  {
+   "i": 31,
+   "v": "J",
+   "text": "Is that a raisin?",
+   "start": 59.593,
+   "end": 60.851
+  },
+  {
+   "i": 32,
+   "v": "N",
+   "text": "She raised her spoon.",
+   "start": 60.951,
+   "end": 62.001
+  },
+  {
+   "i": 33,
+   "v": "M",
+   "text": "No! I'm a jellybean!",
+   "start": 62.101,
+   "end": 63.182,
+   "sfx": "zip",
+   "sfx_at": 63.212
+  },
+  {
+   "i": 34,
+   "v": "N",
+   "text": "Now I was the size of a crumb.",
+   "start": 63.732,
+   "end": 65.083
+  },
+  {
+   "i": 35,
+   "v": "N",
+   "text": "One more lie, and I'd vanish forever. Just like my brother.",
+   "start": 65.233,
+   "end": 68.165
+  },
+  {
+   "i": 36,
+   "v": "N",
+   "text": "Then it hit me.",
+   "start": 68.465,
+   "end": 69.265
+  },
+  {
+   "i": 37,
+   "v": "N",
+   "text": "If lies make you shrink, the truth must make you grow.",
+   "start": 69.365,
+   "end": 71.81
+  },
+  {
+   "i": 38,
+   "v": "N",
+   "text": "So I took a deep breath, and shouted.",
+   "start": 71.96,
+   "end": 73.602
+  },
+  {
+   "i": 39,
+   "v": "M",
+   "text": "I smashed the pumpkin!",
+   "start": 73.752,
+   "end": 74.853,
+   "sfx": "boing",
+   "sfx_at": 74.883
+  },
+  {
+   "i": 40,
+   "v": "M",
+   "text": "I ate Grandma's birthday cake!",
+   "start": 75.353,
+   "end": 76.912,
+   "sfx": "boing",
+   "sfx_at": 76.942
+  },
+  {
+   "i": 41,
+   "v": "M",
+   "text": "I still sleep with a nightlight!",
+   "start": 77.412,
+   "end": 78.766,
+   "sfx": "boing2",
+   "sfx_at": 78.796
+  },
+  {
+   "i": 42,
+   "v": "N",
+   "text": "The whole fair gasped.",
+   "start": 79.616,
+   "end": 80.672
+  },
+  {
+   "i": 43,
+   "v": "N",
+   "text": "I was back to normal.",
+   "start": 80.772,
+   "end": 81.828
+  },
+  {
+   "i": 44,
+   "v": "N",
+   "text": "Then a tiny voice came from the next pie over.",
+   "start": 82.028,
+   "end": 84.111
+  },
+  {
+   "i": 45,
+   "v": "N",
+   "text": "It was my brother!",
+   "start": 84.211,
+   "end": 85.053
+  },
+  {
+   "i": 46,
+   "v": "N",
+   "text": "He'd been living on pie crust for two whole years.",
+   "start": 85.153,
+   "end": 87.396
+  },
+  {
+   "i": 47,
+   "v": "T",
+   "text": "I never did my homework!",
+   "start": 87.496,
+   "end": 89.05,
+   "sfx": "boing",
+   "sfx_at": 89.08
+  },
+  {
+   "i": 48,
+   "v": "N",
+   "text": "He was back!",
+   "start": 89.55,
+   "end": 90.248
+  },
+  {
+   "i": 49,
+   "v": "N",
+   "text": "The judge gave me a ribbon. Most honest kid in town.",
+   "start": 90.448,
+   "end": 93.14
+  },
+  {
+   "i": 50,
+   "v": "N",
+   "text": "Then Dad hugged me.",
+   "start": 93.29,
+   "end": 94.203
+  },
+  {
+   "i": 51,
+   "v": "D",
+   "text": "Promise you'll never lie again?",
+   "start": 94.303,
+   "end": 95.756
+  },
+  {
+   "i": 52,
+   "v": "M",
+   "text": "I promise.",
+   "start": 95.856,
+   "end": 96.628,
+   "sfx": "zip",
+   "sfx_at": 96.658
+  }
+ ]
+}

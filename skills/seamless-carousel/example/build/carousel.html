@@ -1,0 +1,211 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>seamless carousel</title>
+<style>
+  /* Apple system fonts (this style is Mac-only: Apple Vision does the cut-outs) */
+  @font-face { font-family: 'SF'; src: url('file:///System/Library/Fonts/SFNS.ttf'); font-weight: 100 1000; }
+  @font-face { font-family: 'SFR'; src: url('file:///System/Library/Fonts/SFNSRounded.ttf'); font-weight: 100 1000; }
+
+  :root {
+    --slide-w: 1080px;
+    --slide-h: 1350px;
+    --gap: #ff00ff;            /* never visible in a finished slide: render.py fails if any of it shows */
+    --bubble-grey: #e9e9eb;
+    --bubble-blue: #0a84ff;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body { background: #111; }
+  #stage {
+    position: relative; overflow: hidden;
+    width: calc(var(--slide-w) * var(--slides, 5)); height: var(--slide-h);
+    background: var(--gap);
+    font-family: 'SF', -apple-system, system-ui, sans-serif;
+  }
+
+  /* full-bleed ground per slide: a photo or a real surface */
+  .bg { position: absolute; top: 0; width: var(--slide-w); height: var(--slide-h); overflow: hidden; }
+  .bg img { width: 100%; height: 100%; object-fit: cover; display: block; }
+
+  /* cut-outs (background removed in prep.py) */
+  .cut { position: absolute; display: block; }
+  .cut.obj { filter: drop-shadow(0 16px 20px rgba(0,0,0,.24)); }
+  .cut.person { filter: drop-shadow(0 12px 26px rgba(0,0,0,.20)); }
+  .cut.sticker { filter: drop-shadow(0 8px 10px rgba(0,0,0,.22)); }   /* S.sticker() bakes the white die-cut border in */
+  .emoji {                             /* emoji stickers: a white border + a soft shadow */
+    filter: drop-shadow(5px 0 0 #fff) drop-shadow(-5px 0 0 #fff) drop-shadow(0 5px 0 #fff)
+            drop-shadow(0 -5px 0 #fff) drop-shadow(0 8px 10px rgba(0,0,0,.22));
+  }
+  .emoji { position: absolute; line-height: 1; font-family: 'Apple Color Emoji'; }
+
+  /* iMessage bubbles: .in = grey (them), .out = blue (you) */
+  .bubble {
+    position: absolute; white-space: nowrap;
+    font-family: 'SF'; font-weight: 400; letter-spacing: -0.2px;
+    font-size: 46px; line-height: 1.15;
+    padding: 18px 32px 20px; border-radius: 44px;
+    filter: drop-shadow(0 6px 14px rgba(0,0,0,.16));
+  }
+  .bubble svg.tail { position: absolute; bottom: 0; width: 60px; height: 44px; z-index: -1; }
+  .bubble.in  { background: var(--bubble-grey); color: #000; }
+  .bubble.in svg.tail { left: -14px; color: var(--bubble-grey); }
+  .bubble.out { background: var(--bubble-blue); color: #fff; }
+  .bubble.out svg.tail { right: -14px; transform: scaleX(-1); color: var(--bubble-blue); }
+
+  /* round letter tiles */
+  .tile {
+    position: absolute; width: 168px; height: 168px; border-radius: 50%;
+    background: radial-gradient(circle at 36% 28%, #ffffff 0%, #fbfbfb 46%, #e2e1e4 100%);
+    box-shadow: 0 10px 18px rgba(0,0,0,.28), inset 0 -8px 12px rgba(0,0,0,.07), inset 0 4px 6px rgba(255,255,255,.9);
+    display: flex; align-items: center; justify-content: center;
+    font-family: 'SF'; font-weight: 860; font-size: 100px; color: #121212;
+  }
+  .tile span { transform: translateY(2px); }
+
+  /* Instagram-style location sticker */
+  .loc {
+    position: absolute; background: #fff; border-radius: 14px;
+    padding: 14px 30px 14px 20px; display: flex; align-items: center; gap: 12px;
+    box-shadow: 0 6px 16px rgba(0,0,0,.20);
+    font-family: 'Avenir Next Condensed'; font-weight: 600; font-size: 52px; letter-spacing: .5px; color: #0c0c0c;
+    text-transform: uppercase; white-space: nowrap;
+  }
+  .loc svg { width: 40px; height: 48px; flex: none; }
+
+  /* macOS Photo Booth window */
+  .booth {
+    position: absolute; border-radius: 16px; overflow: hidden; background: #e6e6e6;
+    box-shadow: 0 34px 70px rgba(0,0,0,.34), 0 0 0 1.5px rgba(0,0,0,.18);
+  }
+  .booth .bar {
+    height: 48px; position: relative; display: flex; align-items: center; justify-content: center;
+    background: linear-gradient(#efefef, #dedede); border-bottom: 1px solid #c4c4c4;
+    font-family: 'SF'; font-weight: 600; font-size: 19px; color: #4a4a4a;
+  }
+  .booth .lights { position: absolute; left: 18px; top: 15px; display: flex; gap: 10px; }
+  .booth .lights i { width: 18px; height: 18px; border-radius: 50%; display: block; box-shadow: inset 0 0 0 1px rgba(0,0,0,.12); }
+  .booth .shot { display: block; width: 100%; object-fit: cover; }
+  .booth .tools {
+    height: 74px; position: relative; display: flex; align-items: center; justify-content: center;
+    background: linear-gradient(#e9e9e9, #d8d8d8); border-top: 1px solid #c4c4c4;
+  }
+  .booth .views { position: absolute; left: 20px; display: flex; gap: 6px; }
+  .booth .views i { width: 30px; height: 22px; border-radius: 5px; background: #fdfdfd; border: 1.5px solid #b9b9b9; display: block; }
+  .booth .shutter {
+    width: 54px; height: 54px; border-radius: 50%;
+    background: radial-gradient(circle at 50% 35%, #ff5a4e, #d92a20);
+    box-shadow: 0 2px 4px rgba(0,0,0,.25), inset 0 0 0 1.5px rgba(0,0,0,.15);
+    display: flex; align-items: center; justify-content: center;
+  }
+  .booth .effects {
+    position: absolute; right: 20px; font-family: 'SF'; font-size: 17px; color: #333;
+    padding: 6px 16px; border-radius: 7px; background: #fbfbfb; border: 1.5px solid #bdbdbd;
+  }
+
+  /* preview-only guides (?guides=1): seams in red, slide 1's grid-crop safe zone (x 86-994) dashed */
+  .guide { position: absolute; top: 0; height: 100%; z-index: 999; display: none; pointer-events: none; }
+  .guide.seam { width: 2px; background: rgba(255,0,80,.8); }
+  .guide.safe { width: 0; border-left: 2px dashed rgba(0,200,255,.9); }
+  .guide.label { height: auto; top: 8px; font: 600 22px 'SF'; color: #fff; background: rgba(0,0,0,.55); padding: 2px 8px; border-radius: 6px; }
+  body.guides .guide { display: block; }
+</style>
+</head>
+<body>
+<div id="stage" data-slides="5"></div>
+
+<script>
+// ---------------------------------------------------------------- building blocks (keep)
+const W = 1080, H = 1350;
+const stage = document.getElementById('stage');
+const SLIDES = +stage.dataset.slides;
+stage.style.setProperty('--slides', SLIDES);
+if (new URLSearchParams(location.search).has('guides')) document.body.classList.add('guides');
+
+const TAIL = '<svg class="tail" viewBox="0 0 60 44"><path d="M60 0 L60 44 L36 44 C26 44 12 44 2 42 C10 36 14 28 14 14 L14 0 Z" fill="currentColor"/></svg>';
+const PIN = '<svg viewBox="0 0 40 48"><path d="M20 45 C20 45 5 29 5 18 A15 15 0 0 1 35 18 C35 29 20 45 20 45 Z" fill="none" stroke="#0c0c0c" stroke-width="3.6" stroke-linejoin="round"/><circle cx="20" cy="18" r="5.6" fill="none" stroke="#0c0c0c" stroke-width="3.6"/></svg>';
+
+function el(html, z) {                       // add an element to the stage; z = stacking order
+  const t = document.createElement('template');
+  t.innerHTML = html.trim();
+  const n = t.content.firstElementChild;
+  if (z !== undefined) n.style.zIndex = z;
+  stage.appendChild(n);
+  return n;
+}
+const px = v => (typeof v === 'number' ? v + 'px' : v);
+function at(n, { x, y, w, h, r = 0, flip = false }) {   // place it: stage pixels, x from the left of slide 1
+  n.style.left = px(x); n.style.top = px(y);
+  if (w !== undefined) n.style.width = px(w);
+  if (h !== undefined) n.style.height = px(h);
+  const t = [];
+  if (r) t.push(`rotate(${r}deg)`);
+  if (flip) t.push('scaleX(-1)');
+  if (t.length) n.style.transform = t.join(' ');
+  return n;
+}
+const ground = (i, src, pos = '50% 50%') =>           // slide i (1-based) gets a full-bleed photo / surface
+  at(el(`<div class="bg"><img src="${src}" style="object-position:${pos}"></div>`, 1), { x: (i - 1) * W, y: 0 });
+const cut = (src, kind, z) => el(`<img class="cut ${kind}" src="${src}">`, z);   // kind: obj | person | sticker
+const emoji = (ch, size, z = 9) => el(`<div class="emoji" style="font-size:${size}px">${ch}</div>`, z);
+const bubble = (text, side, z = 10) => el(`<div class="bubble ${side}">${text}${TAIL}</div>`, z);  // side: in | out
+const loc = (text, z = 11) => el(`<div class="loc">${PIN}${text}</div>`, z);
+function tiles(word, { x, y, step = 150, dy = [-4, 6, -2, 8, -6, 4, 0, 6], z = 6 }) {
+  word.split('').forEach((ch, i) => at(el(`<div class="tile"><span>${ch}</span></div>`, z), { x: x + i * step, y: y + dy[i % dy.length] }));
+}
+const booth = (src, { shotH = 645, pos = '50% 40%', title = 'Photo Booth', z = 6 } = {}) => el(`<div class="booth">
+  <div class="bar"><div class="lights"><i style="background:#ff5f57"></i><i style="background:#febc2e"></i><i style="background:#28c840"></i></div>${title}</div>
+  <img class="shot" src="${src}" style="height:${shotH}px;object-position:${pos}">
+  <div class="tools"><div class="views"><i></i><i></i><i></i></div>
+    <div class="shutter"><svg width="26" height="20" viewBox="0 0 26 20"><path d="M3 4h5l2-3h6l2 3h5a2 2 0 0 1 2 2v11a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2z" fill="#fff"/><circle cx="13" cy="11" r="4.4" fill="#d92a20"/></svg></div>
+    <div class="effects">Effects</div></div></div>`, z);
+
+// ---------------------------------------------------------------- the layout (edit this part)
+// grounds: every slide gets a real photo or surface, never the flat placeholder
+ground(1, 'assets/bg-palms.jpg');
+ground(2, 'assets/bg-sand.jpg');
+ground(3, 'assets/bg-coast.jpg');
+ground(4, 'assets/bg-huts.jpg');
+ground(5, 'assets/bg-marble.jpg');
+
+// SLIDE 1: the hook over the calm sky, inside the grid-crop safe zone (x 86-994)
+at(bubble('summer photo', 'in', 7), { x: 236, y: 118 });
+at(emoji('🌟', 66), { x: 560, y: 88, r: 14 });
+tiles('DUMP', { x: 222, y: 246 });
+
+// seam 1: the coffee at the top, the camera at the bottom: its screen (the dog) stays whole on slide 1,
+// the buttons cross the seam, so no face is cut in two
+at(cut('assets/coffee.png', 'obj', 7), { x: 840, y: 18, w: 440, r: 4 });   // clear of the P tile and of the top edge
+at(cut('assets/camera.png', 'obj', 6), { x: 596, y: 640, w: 780, r: -4 });
+at(emoji('⭐️', 86, 8), { x: 584, y: 650, r: -16 });
+
+// SLIDE 2: the friend, cut out, bleeding off the bottom edge (her photo ends at the chest)
+at(cut('assets/friend.png', 'person', 5), { x: 1236, y: 492, w: 912 });
+at(emoji('✨', 120), { x: 1316, y: 380, r: -8 });
+at(emoji('💛', 88, 8), { x: 1312, y: 1032, r: 10 });   // hides the strap slot, where the wrist strap was cut off
+
+// seam 2: the location sticker, and a strawberry sticker lower down
+at(loc('out of office'), { x: 1939, y: 236, r: -3 });   // the seam falls between OF and OFFICE
+at(cut('assets/strawberry.png', 'sticker', 8), { x: 2030, y: 1086, w: 250, r: -18 });
+
+// seam 3: grapes hang in from the top, a lemon rolls across the bottom
+at(cut('assets/grapes.png', 'obj', 5), { x: 3070, y: -70, w: 560, r: -10, flip: true });   // glossy side faces slide 3
+at(cut('assets/lemon.png', 'obj', 7), { x: 3070, y: 1010, w: 360, r: -14 });
+
+// seam 4: the Photo Booth window, mostly on slide 5, holding a photo
+at(booth('assets/booth-shot.jpg', { pos: '50% 38%' }), { x: 4150, y: 310, w: 880 });
+at(cut('assets/lemon-half.png', 'sticker', 8), { x: 4222, y: 952, w: 210, r: -12 });   // half on each slide
+
+// SLIDE 5: the reply on the window's corner, a cherry and sparkles so no corner sits empty
+at(bubble('same time next year? ☀️', 'out'), { x: 4716, y: 262 });   // sits on the window's corner, clear of its title
+at(emoji('✨', 96, 10), { x: 5236, y: 440, r: 6 });
+at(cut('assets/cherry.png', 'obj', 9), { x: 5096, y: 960, w: 240, r: -14 });
+at(emoji('✨', 70, 10), { x: 5000, y: 1180, r: -10 });
+
+// ---------------------------------------------------------------- guides (preview only, keep)
+for (let i = 1; i < SLIDES; i++) at(el('<div class="guide seam"></div>'), { x: i * W - 1, y: 0 });
+for (const x of [86, 994]) at(el('<div class="guide safe"></div>'), { x, y: 0 });
+for (let i = 0; i < SLIDES; i++) at(el(`<div class="guide label">${i + 1}</div>`), { x: i * W + 12, y: 8 });
+</script>
+</body>
+</html>

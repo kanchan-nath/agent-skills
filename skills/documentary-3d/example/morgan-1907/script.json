@@ -1,0 +1,20 @@
+{
+ "title": "The Panic of 1907 — a 3D documentary",
+ "narrator": { "voice": "am_michael", "speed": 0.98 },
+ "lines": [
+  { "text": "In October nineteen oh seven, the money in New York began to disappear.", "gap": 0.3 },
+  { "text": "And only one man could stop it.", "gap": 0.25 },
+  { "text": "J. Pierpont Morgan.", "gap": 0.7 },
+  { "text": "America had no central bank. Nobody whose job it was to end a panic.", "gap": 0.5 },
+  { "text": "When the Knickerbocker Trust ran out of cash, the lines spread from bank to bank.", "gap": 0.4 },
+  { "text": "The stock exchange was minutes from closing its doors.", "gap": 0.35 },
+  { "text": "Morgan raised over twenty million dollars in a quarter of an hour.", "gap": 0.6 },
+  { "text": "Then, on a Saturday night, he called the city's bankers to his library.", "gap": 0.35 },
+  { "text": "And locked the door.", "gap": 0.8 },
+  { "text": "At four forty-five in the morning, they agreed to a twenty-five million dollar rescue.", "gap": 0.5 },
+  { "text": "The panic broke.", "gap": 0.7 },
+  { "text": "A seventy-year-old man had done the job of a central bank.", "gap": 0.45 },
+  { "text": "Six years later, Congress made sure no one would ever have to again.", "gap": 0.4 },
+  { "text": "The Federal Reserve.", "gap": 1.6 }
+ ]
+}

@@ -1,0 +1,352 @@
+{
+ "duration": 98.478,
+ "sections": [
+  {
+   "kind": "sneaky",
+   "start": 0.0,
+   "end": 8.018
+  },
+  {
+   "kind": "happy",
+   "start": 8.118,
+   "end": 20.584999999999997,
+   "root": 62
+  },
+  {
+   "kind": "sneaky",
+   "start": 20.685,
+   "end": 28.387
+  },
+  {
+   "kind": "tense",
+   "start": 29.507,
+   "end": 44.147,
+   "root": 38
+  },
+  {
+   "kind": "cool",
+   "start": 44.247,
+   "end": 47.496
+  },
+  {
+   "kind": "frantic",
+   "start": 47.546,
+   "end": 56.577000000000005
+  },
+  {
+   "kind": "tense",
+   "start": 57.247,
+   "end": 68.415,
+   "root": 36
+  },
+  {
+   "kind": "choir",
+   "start": 68.465,
+   "end": 73.652,
+   "notes": [
+    62,
+    66,
+    69,
+    74
+   ],
+   "gain": 0.7
+  },
+  {
+   "kind": "happy",
+   "start": 73.752,
+   "end": 79.566,
+   "root": 64
+  },
+  {
+   "kind": "happy",
+   "start": 80.772,
+   "end": 96.608,
+   "root": 62
+  }
+ ],
+ "ducks": [],
+ "cues": [
+  {
+   "t": 3.37,
+   "name": "whoosh",
+   "gain": 0.5,
+   "pan": 0.3
+  },
+  {
+   "t": 3.42,
+   "name": "flap",
+   "gain": 0.5,
+   "pan": 0.0
+  },
+  {
+   "t": 3.62,
+   "name": "gull",
+   "gain": 0.5,
+   "pan": 0.2
+  },
+  {
+   "t": 5.798,
+   "name": "splat",
+   "gain": 0.55,
+   "pan": 0.0
+  },
+  {
+   "t": 10.973,
+   "name": "zip",
+   "gain": 0.6,
+   "pan": 0.2
+  },
+  {
+   "t": 12.293,
+   "name": "pop",
+   "gain": 0.4,
+   "pan": 0.0
+  },
+  {
+   "t": 14.561,
+   "name": "horn",
+   "gain": 0.35,
+   "pan": -0.2
+  },
+  {
+   "t": 25.82,
+   "name": "slap",
+   "gain": 0.45,
+   "pan": 0.0
+  },
+  {
+   "t": 26.0,
+   "name": "slap",
+   "gain": 0.45,
+   "pan": 0.0
+  },
+  {
+   "t": 26.22,
+   "name": "slap",
+   "gain": 0.45,
+   "pan": 0.0
+  },
+  {
+   "t": 27.63,
+   "name": "crack",
+   "gain": 0.9,
+   "pan": 0.0
+  },
+  {
+   "t": 27.68,
+   "name": "whoosh",
+   "gain": 0.35,
+   "pan": 0.3
+  },
+  {
+   "t": 28.437,
+   "name": "smash",
+   "gain": 1.0,
+   "pan": 0.0
+  },
+  {
+   "t": 28.487,
+   "name": "boom",
+   "gain": 0.5,
+   "pan": 0.0
+  },
+  {
+   "t": 31.484,
+   "name": "zip",
+   "gain": 1.0,
+   "pan": 0.0
+  },
+  {
+   "t": 32.104,
+   "name": "slide_down",
+   "gain": 0.25,
+   "pan": 0.0
+  },
+  {
+   "t": 34.652,
+   "name": "zip",
+   "gain": 1.0,
+   "pan": 0.0
+  },
+  {
+   "t": 37.341,
+   "name": "zip",
+   "gain": 1.0,
+   "pan": 0.0
+  },
+  {
+   "t": 42.191,
+   "name": "zip",
+   "gain": 1.0,
+   "pan": 0.0
+  },
+  {
+   "t": 47.746,
+   "name": "gull",
+   "gain": 0.7,
+   "pan": -0.3
+  },
+  {
+   "t": 48.81,
+   "name": "whoosh",
+   "gain": 0.9,
+   "pan": 0.0
+  },
+  {
+   "t": 48.96,
+   "name": "flap",
+   "gain": 0.8,
+   "pan": 0.0
+  },
+  {
+   "t": 49.38,
+   "name": "flap",
+   "gain": 0.55,
+   "pan": 0.2
+  },
+  {
+   "t": 50.38,
+   "name": "flap",
+   "gain": 0.55,
+   "pan": -0.2
+  },
+  {
+   "t": 51.38,
+   "name": "flap",
+   "gain": 0.55,
+   "pan": 0.2
+  },
+  {
+   "t": 52.38,
+   "name": "flap",
+   "gain": 0.55,
+   "pan": -0.2
+  },
+  {
+   "t": 53.38,
+   "name": "flap",
+   "gain": 0.55,
+   "pan": 0.2
+  },
+  {
+   "t": 53.699,
+   "name": "gull",
+   "gain": 0.6,
+   "pan": 0.2
+  },
+  {
+   "t": 54.636,
+   "name": "twinkle",
+   "gain": 0.35,
+   "pan": 0.0
+  },
+  {
+   "t": 56.177,
+   "name": "slide_down",
+   "gain": 0.4,
+   "pan": 0.0
+  },
+  {
+   "t": 56.627,
+   "name": "splat",
+   "gain": 1.0,
+   "pan": 0.0
+  },
+  {
+   "t": 61.051,
+   "name": "slide_up",
+   "gain": 0.3,
+   "pan": 0.0
+  },
+  {
+   "t": 63.212,
+   "name": "zip",
+   "gain": 1.0,
+   "pan": 0.0
+  },
+  {
+   "t": 68.565,
+   "name": "sparkle",
+   "gain": 0.6,
+   "pan": 0.0
+  },
+  {
+   "t": 68.565,
+   "name": "ding",
+   "gain": 0.35,
+   "pan": 0.0
+  },
+  {
+   "t": 74.883,
+   "name": "grow",
+   "gain": 1.0,
+   "pan": 0.0
+  },
+  {
+   "t": 75.333,
+   "name": "twinkle",
+   "gain": 0.3,
+   "pan": 0.0
+  },
+  {
+   "t": 76.942,
+   "name": "grow",
+   "gain": 1.0,
+   "pan": 0.0
+  },
+  {
+   "t": 77.392,
+   "name": "twinkle",
+   "gain": 0.3,
+   "pan": 0.0
+  },
+  {
+   "t": 78.796,
+   "name": "grow",
+   "gain": 1.0,
+   "pan": 0.0
+  },
+  {
+   "t": 79.156,
+   "name": "grow",
+   "gain": 1.0,
+   "pan": 0.0
+  },
+  {
+   "t": 79.616,
+   "name": "gasp",
+   "gain": 1.0,
+   "pan": 0.0
+  },
+  {
+   "t": 89.08,
+   "name": "grow",
+   "gain": 1.0,
+   "pan": 0.0
+  },
+  {
+   "t": 89.85,
+   "name": "cheer",
+   "gain": 0.8,
+   "pan": 0.0
+  },
+  {
+   "t": 90.648,
+   "name": "confetti",
+   "gain": 0.5,
+   "pan": 0.0
+  },
+  {
+   "t": 96.658,
+   "name": "zip",
+   "gain": 1.0,
+   "pan": 0.0
+  },
+  {
+   "t": 97.158,
+   "name": "trombone",
+   "gain": 0.6,
+   "pan": 0.0
+  }
+ ]
+}
